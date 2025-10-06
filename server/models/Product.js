@@ -61,3 +61,7 @@ const productSchema = new mongoose.Schema(
         timestamps: true,
     }
 );
+
+// Penambahan 
+const Product = mongoose.model('Product', productSchema);
+export default Product;
